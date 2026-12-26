@@ -21,7 +21,13 @@
 	  <groupId>kwee</groupId>
 	  <artifactId>library</artifactId>
 	  <version>${revision}</version>
-	</dependency> 
+	</dependency>
+	<dependency>
+      <groupId>kwee</groupId>
+      <artifactId>testutils</artifactId>
+      <version>${revision}</version>
+      <scope>test</scope>
+    </dependency>	
     <dependency>
       <groupId>org.gnucash</groupId>
       <artifactId>gnucash-api</artifactId>
